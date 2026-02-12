@@ -6,13 +6,13 @@ TBP 10 (Top 10 Blockchain) is an investment strategy that invests in the top 10 
 - 1:1 peg
 - Portfolio rebalancing every 6 months
 - Full coverage through DRF Fundation, including network fees.
-- DRF Fundation's own 0.1% commission
+- DRF Fundation's own 0.1% commission (commission is calculated daily based on the net asset value of the strategy)
 
 TBP 10 (Top 10 Blockchain) is an investment strategy that invests in the top 10 Blockchain projects with the option to pay out DIV IN dividends. DIV IN dividends received are fully reinvested in TBP 10, based on the capitalization of the projects included in the strategy.
 - 1:1 pegging
 - Portfolio rebalancing every 6 months
 - Full coverage through DRF Fundation, including network fees.
-- DRF Fundation's own 0.1% commission
+- DRF Fundation's own 0.1% commission (commission is calculated daily based on the net asset value of the strategy)
 
 RIC S&P 500 Profit Per Capita is a token reflecting the profit per capita dynamics of the 500 largest global companies included in the S&P 500 index.
 
