@@ -2,11 +2,11 @@ The RIC Global Fund is a fund that issues regulated investment products in the f
 
 DRF Fundation is a tokenized Fund fund that specializes in creating and promoting its own investment strategies within a tokenized economy, including blockchain.
 
-TBP 10 (Top 10 Blockchain) is an investment strategy that invests in the top 10 Blockchain projects with the option to pay DIV ON dividends. Dividends are paid every 6 months in tokens from the projects included in the strategy to the wallets of token holders. Dividends received within the strategy are fully reinvested in TBP 10, based on the capitalization of the projects included in the strategy.
-- 1:1 peg
+TBP 10 (Top 10 Blockchain) is an investment strategy that invests in the top 10 Blockchain projects with the option to pay DIV ON dividends. Dividends are paid every 6 months in tokens from the projects included in the strategy to the wallets of token holders.
+- 1:1 pegging
 - Portfolio rebalancing every 6 months
 - Full coverage through DRF Fundation, including network fees.
-- DRF Fundation's own 0.1% commission (commission is calculated daily based on the net asset value of the strategy)
+- DRF Fundation's own commission of 0.1% (the commission is calculated daily based on the net asset value of the strategy's assets)
 
 TBP 10 (Top 10 Blockchain) is an investment strategy that invests in the top 10 Blockchain projects with the option to pay out DIV IN dividends. DIV IN dividends received are fully reinvested in TBP 10, based on the capitalization of the projects included in the strategy.
 - 1:1 pegging
