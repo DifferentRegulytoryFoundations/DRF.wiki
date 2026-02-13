@@ -1,5 +1,6 @@
-The World Reserve Fund:
-The World Reserve Fund is a non-directly pegged commodity backed by liquid instruments, designed to cover the inflation of global currencies and issued as a tokenized asset.
+The World Reserve (WRC):
+The World Reserve (WRC) is a non-directly pegged commodity backed by liquid instruments, designed to cover the inflation of global currencies and issued as a tokenized asset.
+
 
 - Initial supply: global GDP at the time of issue, converted to US dollars.
 - Total supply is unlimited.
@@ -12,3 +13,5 @@ The World Reserve Fund is a non-directly pegged commodity backed by liquid instr
 - The issuer has the right to lend the asset.
 
 <img width="2560" height="2560" alt="The World Reserve" src="https://github.com/user-attachments/assets/785640f5-b577-4799-9ad3-99641563ab88" />
+<img width="2560" height="2560" alt="WRC" src="https://github.com/user-attachments/assets/06ffd7e3-214e-457c-9527-b75bbd392bc4" />
+<img width="256" height="256" alt="WRC 256x256" src="https://github.com/user-attachments/assets/9371d8d4-7068-4cd3-99e1-a9eff83c250b" />
