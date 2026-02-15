@@ -1,3 +1,5 @@
+<img width="256" height="256" alt="ултра улучшенное с антарктидой" src="https://github.com/user-attachments/assets/bff0048e-fafe-4835-a3d2-46b241997628" />
+
 White paper of the country DRF - the world's first virtual country
 
 DRF (Different Regultory Foundations) is a collection of regulatory Foundations that form a control structure called “From Center of Mass to Center of Mass.”
@@ -127,4 +129,4 @@ GDP token by country (Russia, USA, etc.) is an investment strategy that engages 
 - The issuer’s obligation to decide on the payment of dividends from profits from direct investments increases confidence in the token
 - The ease of estimating GDP gives the investor a degree of understanding as to whether the token is worth investing in
 
-<img width="256" height="256" alt="ултра улучшенное с антарктидой" src="https://github.com/user-attachments/assets/bff0048e-fafe-4835-a3d2-46b241997628" />
+
