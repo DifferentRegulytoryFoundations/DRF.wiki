@@ -29,7 +29,7 @@ Consists of:
 - Economic Block
 - Science Block
 - Legal Block
-- Numpad
+- Digital block
 - Entrepreneurial Block
 - Social Block
 - Infrastructure Block
