@@ -1,5 +1,33 @@
 <img width="256" height="256" alt="ултра улучшенное с антарктидой" src="https://github.com/user-attachments/assets/bff0048e-fafe-4835-a3d2-46b241997628" />
 
+Menshenin Vladimir Dmitrievich 
+Российская Федерация
+Паспорт: 
+Меньшенин Владимир Дмитриевич
+Серия и номер - 4513 174409
+Выдан: Отделение УФМС России по ГОР. Москве по району Нагорный 19.07.2013 код подразделения: 770-038
+Пол: муж
+Дата рождения: 28.05.1992
+Место рождения: ГОР. Ташкент Хамзинского р-на Республика Узбекистан
+Зарегистрирован: 24 декабря 2003 г.
+Пункт: ГОР. Москва
+Р-н: Ш. Варшавское
+Дом 70 , корп. 2, кв. 83
+ОТДЕЛЕНИЕ УФМС РОССИИ по ГОР. МОСКВЕ ПО РАЙОНУ НАГОРНЫЙ
+770-038 
+Сведения о ранее выданных паспортах
+Серия: 4508 Номер: 753531 Код: 772-034 Выдан: 19.10.2006
+Семйеное положение: Холост
+Был женат:
+Дворец Бракосочетания номер 3 Управления ЗАГС Москвы 
+29.12.2019
+С гр. Кузьминой Е.А 03.10.1998г.
+Номер записи и акта: 120199770003503814003
+Выдан заграничный паспорт:
+Серия 76 6261569
+27.12.2021
+ОВМ: 77533
+
 differentregulytoryfoundations@gmail.com
 
 White paper of the country DRF - the world's first virtual country
@@ -9,6 +37,11 @@ The world's first virtual country.
 
 Management structure: Decentralized-hierarchical with cyclic feedback.
 
+Economic system: the economy is a distributed economic system.
+- The state regulates the economy through monetary policy and does not directly participate in regulating the entire economic system. Each unit of society initially possesses distinct legal, economic, and monetary powers.
+
+The country's landscape and infrastructure style represents infrastructure carved from the existing landscape and virtual space with parameters as close as possible to the real world, with integrated artificial intelligence.
+
 Self-sufficient, developing management system:
 
 1. The Supreme Council is the highest governing body of the country, headed by the chosen Family Light from the founder’s family as the head for life, the founder is the head for life in the position of “Highest”. The head of the Supreme Council has the greatest powers within the DRF.
@@ -16,12 +49,12 @@ Self-sufficient, developing management system:
 Consists of:
 - Family Council
 - DRF Fundation
-DRF Token
-Peace Pension Fund
-DRF Fundation (RIC) - regulated investment products
-Global RIC Fund (GDP tokens)
-- World Reserve Currency (WRC)
-(non-market, non-debt liquidity)
+DRF Token
+DRF Pension Fund 
+DRF Fundation (RIC) - regulated investment goods
+The RIC Global Fund (GDP tokens)
+- World Reserve Currency WRC
+(non-market debt-free liquidity)
 
 2. The Round Table is a governing and executive council consisting of Blocs, which is elected and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Table. Each Bloc is independent and has its own monetary and salary options.
 
@@ -50,17 +83,15 @@ Consists of:
 
 
 World Reserve Currency (WRC):
-Currency in equilibrium value is an emission debt currency with a limited emission principle, divided into market and non-market liquidity where non-market liquidity increases according to GDP growth minus inflation.
+A currency in equilibrium is a debt-issued currency with a limited emission principle, divided into market and non-market liquidity, where non-market liquidity increases in line with GDP growth less inflation.
 
-1. Currency is issued to the market according to GDP.
+1. Currency is issued into the market in line with GDP.
 2. An equal amount of currency remains with the issuer.
-3. Currency is divided into market and non-market liquidity.
+3. The currency is divided into market and non-market liquidity.
+- Non-market liquidity is divided into debt for the Round Council and non-debt for the Supreme Council.
+- Market liquidity is used in international monetary relations within the market.
 
-- Non-market liquidity is divided into debt liquidity for the round Council and debt-free liquidity for the Supreme Council
-
-- Market liquidity is used in monetary relations within the market.
-
-Debt-free: at the disposal of the High Council
+Debt-free: at the disposal of the Supreme Council
 - can be issued for market liquidity
 - can be withdrawn from market liquidity through a universal wallet tax (working with the world reserve and the correlation of price and purchasing power taken into account)
 Debt:
@@ -81,6 +112,22 @@ Thus, market and non-market debt and non-debt liquidity are absolutely controlle
 
 Increase in non-market liquidity:
 Non-market liquidity will increase by % of GDP growth. With a general drop in market liquidity and a fall in GDP, non-market liquidity does not increase until the peak of GDP growth is overcome, taking into account complex inflation. If GDP grows but market liquidity decreases, GDP will be recalculated (a situation may arise where, with GDP growth, the amount of liquidity in the market will decrease and prices will fall, and technically GDP may show growth and fall in numbers, then the recalculation will be made without taking into account the decrease in liquidity as if there was no withdrawal).
+
+The Global Exchange is a global exchange trading currencies, commodities, tokenized assets, stocks, derivatives, and all types of resources.
+- Every citizen of the world has the right to register and trade all instruments included in the exchange.
+- Multi-IPO
+Start a business
+Sell the issued product
+Report an honest financial report
+Create a token tied to the business
+Register the token in the exchange's accounting system
+Trade the token
+Pay a commission on the sale
+
+Global Bank – a global bank with deposit and lending rights 
+– can issue its own token.
+- the ability to create a set for every inhabitant of the planet Earth is open, based on the individual's national passport.
+- the ability to create deposit strategies based on the bank's internal rules.
 
 DRF Fundation - official fund Differents Regulytory Foundations country.
 
@@ -130,14 +177,13 @@ The decentralized commodity of the citizens of the world civilization:
 
 Accounting capitalization of the world (ACW): 
 Сalculate the accounting capitalization of planet earth and link any capitalization that will be at the full and rapid disposal of the citizens of the earth.If a full-fledged colony of people appears on Mars, then all the resources of Mars will be linked to the accounting capitalization of the product.
-
-- determine the cost and introduce an unconditional basic income through universal unblocking to the account of every citizen of the earth
-- decentralized storage in each country according to its accounting capitalization
-- The control of the interest rate of the issue to the commodity wallet is carried out by a decentralized community of citizens of the DRF and by President of DRF decentralization community of citizens 
--A global reserve can be issued for a contribution to global public activity by a decentralized community of citizens according to the rules of operation of the accounting system described separately.
-- every citizen of human civilization can receive an asset according to an official document approved by the countries where the citizen received the document officially at birth, if the citizen does not have a birth certificate, he will be able to obtain a certificate in the DRF according to another official document. In order to avoid double expenses, the document must be confirmed by the official party.
-- If a citizen of the world has not received the world reserve as an unconditional basic income since the foundation of the DRF, then the citizen has the right to receive an asset for the entire period of the payments' existence.
-- The Supreme Council can buy goods from the market for a percentage determined by all DRF structures.
+determine the cost and introduce an unconditional basic income through universal unblocking to the account of every citizen of the earth
+decentralized storage in each country according to its accounting capitalization
+The control of the interest rate of the issue to the commodity wallet is carried out by a decentralized community of citizens of the DRF and by President of DRF decentralization community of citizens 
+A global reserve can be issued for a contribution to global public activity by a decentralized community of citizens according to the rules of operation of the accounting system described separately.
+every citizen of human civilization can receive an asset according to an official document approved by the countries where the citizen received the document officially at birth, if the citizen does not have a birth certificate, he will be able to obtain a certificate in the DRF according to another official document. In order to avoid double expenses, the document must be confirmed by the official party.
+If a citizen of the world has not received the world reserve as an unconditional basic income since the foundation of the DRF, then the citizen has the right to receive an asset for the entire period of the payments' existence.
+The Supreme Council can buy goods from the market for a percentage determined by all DRF structures.
 
 
 Официальные контактные данные
