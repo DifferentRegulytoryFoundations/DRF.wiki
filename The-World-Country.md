@@ -122,9 +122,10 @@ GDP tokens by country (Russia, USA, etc.) are an investment strategy that involv
 - The issuer's obligation to decide on dividend payments from profits from direct investments increases confidence in the token.
 - The ease of assessing the GDP allows investors to better understand whether investing in the token is worthwhile.
 Direct investment areas:
-- Transforming the country's open landscape into a new "Confluence" infrastructure style in the real estate industry with its own energy sources.
+- Transforming the country's open landscape into a new "Confluence"-style infrastructure in the real estate industry with its own energy sources.
 An infrastructure style in which all knowledge and construction are carved out of the existing landscape of the designated construction site.
 - Construction of rental communities for all economically active sectors of society.
+- Transforming agriculture into a "self-contained system with minimal resource loss" with its own closed-loop energy sources.
 
 The decentralized commodity of the citizens of the world civilization:
 
