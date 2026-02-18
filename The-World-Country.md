@@ -1,4 +1,7 @@
 
+[White paper of the country DRF.docx](https://github.com/user-attachments/files/25397605/White.paper.of.the.country.DRF.docx)
+[Для РФ белая бумага страны DRF.docx](https://github.com/user-attachments/files/25397609/DRF.docx)
+
 
 
 Menshenin Vladimir Dmitrievich 
