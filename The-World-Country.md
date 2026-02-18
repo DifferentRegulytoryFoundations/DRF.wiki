@@ -44,19 +44,9 @@ Consists of:
 - Global Community of Decentralized Goods
 - Global Community “Your right limits My right”
 
-World Reserve (TWR):
-The World Reserve (WRC) is a commodity backed by liquid instruments designed to cover the inflation of world currencies and issued as a tokenized asset without the possibility of direct earnings by the issuer.
+DRF Token:
+The Token Of Different Regulytory Foundation is a 
 
-Original offering: World GDP at time of issue, valued in US dollars.
-The total offer is unlimited
-- TWR emissions are increased by the percentage of world GDP growth minus inflation once a year after receiving a full economic report on the global economy
-- Market sale at the current exchange rate, based on the calculation that 1 dollar equals 1 TWR
-- The market price of the TWR issuer is adjusted to take into account global inflation
-- Combined collateral with debt and debt-free liquid instruments
-- The issuer actively participates in the market without the right to receive income
-- One-time 4% Fund Fee from the initial token sale
-- Annual 0.05% Fund Fee for each year of token ownership (calculated and charged daily based on the token's net asset value)
-- The issuer has the right to lend the asset independently
 
 World Reserve Currency (WRC):
 Currency in equilibrium value is an emission debt currency with a limited emission principle, divided into market and non-market liquidity where non-market liquidity increases according to GDP growth minus inflation.
@@ -120,14 +110,21 @@ RIC S&P 500 profit per capita is a token that reflects the dynamics of profit pe
 
 The RIC Global Fund (GDP tokens) is a tokenized fund investing in the real sector of the economy:
 
-GDP token by country (Russia, USA, etc.) is an investment strategy that engages in direct investment in the country to which the token is linked with the possibility of paying dividends from investments in the real sector of the country linked to the token. The emission of the token will amount to the GDP of the country for which the token is issued.
-- Emissions are limited by the country’s GDP growth minus inflation
-- The issuer is obliged to invest funds from the sale of the token into the real sector of the country tied to the token
-- The token is freely traded on the securities market
-- The investor is guided by the GDP of the country tied to the token
-- Limited emission and the obligation of the issuer to invest in the real sector of the country tied to the token increases the investment attractiveness of the token
-- The issuer’s obligation to decide on the payment of dividends from profits from direct investments increases confidence in the token
-- The ease of estimating GDP gives the investor a degree of understanding as to whether the token is worth investing in
+GDP Tokens:
+GDP tokens by country (Russia, USA, etc.) are an investment strategy that involves direct investment in the country to which the token is pegged, with the option of paying dividends from investments in the real sector of the country pegged to the token.
+
+- The initial token issue will equal the GDP of the country to which the token is pegged.
+- The total issue is limited by the growth of the country's GDP.
+- The issuer is obligated to invest the proceeds from the token sale in the real sector of the country pegged to the token.
+- The token is traded on the open securities market.
+- The investor is guided by the GDP of the country pegged to the token.
+- The limited issue and the issuer's obligation to invest in the real sector of the country pegged to the token increase the token's investment attractiveness.
+- The issuer's obligation to decide on dividend payments from profits from direct investments increases confidence in the token.
+- The ease of assessing the GDP allows investors to better understand whether investing in the token is worthwhile.
+Direct investment areas:
+- Transforming the country's open landscape into a new "Confluence" infrastructure style in the real estate industry with its own energy sources.
+An infrastructure style in which all knowledge and construction are carved out of the existing landscape of the designated construction site.
+- Construction of rental communities for all economically active sectors of society.
 
 The decentralized commodity of the citizens of the world civilization:
 
