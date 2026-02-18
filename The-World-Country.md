@@ -1,5 +1,7 @@
 <img width="256" height="256" alt="ултра улучшенное с антарктидой" src="https://github.com/user-attachments/assets/bff0048e-fafe-4835-a3d2-46b241997628" />
 
+differentregulytoryfoundations@gmail.com
+
 White paper of the country DRF - the world's first virtual country
 
 DRF (Different Regultory Foundations) is a collection of regulatory Foundations that form a control structure called “From Center of Mass to Center of Mass.”
@@ -13,14 +15,15 @@ Self-sufficient, developing management system:
 
 Consists of:
 - Family Council
-- TWR World Reserve
+- DRF Fundation
+DRF Token
+DRF Pension Fund 
+DRF Fundation (RIC) - regulated investment goods
+The RIC Global Fund (GDP tokens)
 - World Reserve Currency WRC
 (non-market debt-free liquidity)
-- Pension Fund of the World
-- DRF Fundation (RIC) - regulated investment goods
-- RIC Global Fund (GDP tokens)
 
-2. The Round Table is a management executive council consisting of Blocks, which is electoral and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Council. Each Block is independent.
+2. The Round Table is a governing and executive council consisting of Blocs, which is elected and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Table. Each Bloc is independent and has its own monetary and salary options.
 
 Consists of:
 - World Reserve Currency WRC
@@ -29,7 +32,7 @@ Consists of:
 - Economic Block
 - Science Block
 - Legal Block
-- Digital block
+- Digital Block
 - Entrepreneurial Block
 - Social Block
 - Infrastructure Block
@@ -41,11 +44,9 @@ Consists of:
 3.Decentralized Community of Citizens - Council of Citizens, which is headed by a representative elected from the decentralized community of citizens based on the internal rules of the community.
 
 Consists of:
-- Global Community of Decentralized Goods
-- Global Community “Your right limits My right”
-
-DRF Token:
-The Token Of Different Regulytory Foundation is a 
+- Accounting capitalization of the world (ACW)
+- Community of Decentralized Goods
+- Community “Your right limits My right”
 
 
 World Reserve Currency (WRC):
@@ -74,12 +75,18 @@ When lending currency by the Round Council and withdrawing it by the Supreme Cou
 - The Supreme Council is obliged to return the missing amount of currency that was lent from non-market liquidity from the Round Table in favor of the Round Table, so as not to reduce the debt capacity of the Round Table.
 - The Round Table, after withdrawal (repayment of debt), is obliged to return% of the debt in favor of the Supreme Council, so as not to reduce the overall non-market debt-free liquidity of the Supreme Council.
 
+- The Round Table has the right to independently determine its own salary based on a salary rate of a percentage of the funds withdrawn through loans. The salary percentage increases based on increased efficiency of the entire system and increased non-market debt liquidity.
+
 Thus, market and non-market debt and non-debt liquidity are absolutely controlled and can be in equilibrium with each other.
 
 Increase in non-market liquidity:
 Non-market liquidity will increase by % of GDP growth. With a general drop in market liquidity and a fall in GDP, non-market liquidity does not increase until the peak of GDP growth is overcome, taking into account complex inflation. If GDP grows but market liquidity decreases, GDP will be recalculated (a situation may arise where, with GDP growth, the amount of liquidity in the market will decrease and prices will fall, and technically GDP may show growth and fall in numbers, then the recalculation will be made without taking into account the decrease in liquidity as if there was no withdrawal).
 
-The Pension Fund of the World - is a Tokenized Pension Fund for citizens of the world with a semi-automatic investment strategy and the highest possible liquidity. The issued token is a commodity and is sold on the open market, the proceeds are invested in the token:
+DRF Fundation - official fund Differents Regulytory Foundations country.
+
+1.DRF Token - is a country token of Differents Regulatory Frameworks that is tied to all activities of the country and is linked to its own "profit per capita" reporting standards, without voting rights but with the right to pay dividends.
+
+2.DRF Pension Fund  - is a Tokenized Pension Fund for citizens of the world with a semi-automatic investment strategy and the highest possible liquidity. The issued token is a commodity and is sold on the open market, the proceeds are invested in the token:
 
 Composition of the Token
 10 largest industries in the world economy
@@ -91,7 +98,7 @@ Composition of the Token
 - The fund is open and does not oblige citizens to participate forcibly
 - The Fund’s own commission is 0.1%, the commission is taken from the initial sale of the token and for each subsequent year of token ownership (calculated daily based on the net asset value of the strategy
 
-DRF Fundation (RIC) is a fund that issues regulated investment products and strategies in the form of tokens that reflect the dynamics of various investment instruments. Since RIC is a commodity, even in the event of bankruptcy of the issuer, there is no risk of bankruptcy of the RIC token:
+3.DRF Fundation (RIC) is a fund that issues regulated investment products and strategies in the form of tokens that reflect the dynamics of various investment instruments. Since RIC is a commodity, even in the event of bankruptcy of the issuer, there is no risk of bankruptcy of the RIC token:
 
 TBP 10 DIV ON (Top 10 Blockchain) is an investment strategy that invests in the top 10 blockchain projects with the possibility of paying dividends DIV ON. Dividends are paid every 6 months in tokens from projects included in the strategy to the wallets of token holders.
 - 1:1 binding
@@ -108,38 +115,37 @@ TBP 10 DIV IN (Top 10 Blockchain) is an investment strategy that invests in the 
 RIC S&P 500 profit per capita is a token that reflects the dynamics of profit per person among the 500 largest global companies included in the S&P 500 index.
 - It is necessary to collect large data in a semi-automatic mode for the successful operation of the token.
 
-The RIC Global Fund (GDP tokens) is a tokenized fund investing in the real sector of the economy:
+4.The RIC Global Fund (GDP tokens) is a tokenized fund investing in the real sector of the economy:
 
-GDP Tokens:
-GDP tokens by country (Russia, USA, etc.) are an investment strategy that involves direct investment in the country to which the token is pegged, with the option of paying dividends from investments in the real sector of the country pegged to the token.
-
-- The initial token issue will equal the GDP of the country to which the token is pegged.
-- The total issue is limited by the growth of the country's GDP.
-- The issuer is obligated to invest the proceeds from the token sale in the real sector of the country pegged to the token.
-- The token is traded on the open securities market.
-- The investor is guided by the GDP of the country pegged to the token.
-- The limited issue and the issuer's obligation to invest in the real sector of the country pegged to the token increase the token's investment attractiveness.
-- The issuer's obligation to decide on dividend payments from profits from direct investments increases confidence in the token.
-- The ease of assessing the GDP allows investors to better understand whether investing in the token is worthwhile.
-Direct investment areas:
-- Transforming the country's open landscape into a new "Confluence"-style infrastructure in the real estate industry with its own energy sources.
-An infrastructure style in which all knowledge and construction are carved out of the existing landscape of the designated construction site.
-- Construction of rental communities for all economically active sectors of society.
-- Transforming agriculture into a "self-contained system with minimal resource loss" with its own closed-loop energy sources.
+GDP token by country (Russia, USA, etc.) is an investment strategy that engages in direct investment in the country to which the token is linked with the possibility of paying dividends from investments in the real sector of the country linked to the token. The emission of the token will amount to the GDP of the country for which the token is issued.
+- Emissions are limited by the country’s GDP growth minus inflation
+- The issuer is obliged to invest funds from the sale of the token into the real sector of the country tied to the token
+- The token is freely traded on the securities market
+- The investor is guided by the GDP of the country tied to the token
+- Limited emission and the obligation of the issuer to invest in the real sector of the country tied to the token increases the investment attractiveness of the token
+- The issuer’s obligation to decide on the payment of dividends from profits from direct investments increases confidence in the token
+- The ease of estimating GDP gives the investor a degree of understanding as to whether the token is worth investing in
 
 The decentralized commodity of the citizens of the world civilization:
 
-doing by Menshenin Vladimir Dmitrievich
+Accounting capitalization of the world (ACW): 
+Сalculate the accounting capitalization of planet earth and link any capitalization that will be at the full and rapid disposal of the citizens of the earth.If a full-fledged colony of people appears on Mars, then all the resources of Mars will be linked to the accounting capitalization of the product.
+determine the cost and introduce an unconditional basic income through universal unblocking to the account of every citizen of the earth
+decentralized storage in each country according to its accounting capitalization
+The control of the interest rate of the issue to the commodity wallet is carried out by a decentralized community of citizens of the DRF and by President of DRF decentralization community of citizens -A global reserve can be issued for a contribution to global public activity by a decentralized community of citizens according to the rules of operation of the accounting system described separately.
+every citizen of human civilization can receive an asset according to an official document approved by the countries where the citizen received the document officially at birth, if the citizen does not have a birth certificate, he will be able to obtain a certificate in the DRF according to another official document. In order to avoid double expenses, the document must be confirmed by the official party.
+If a citizen of the world has not received the world reserve as an unconditional basic income since the foundation of the DRF, then the citizen has the right to receive an asset for the entire period of the payments' existence.
+The Supreme Council can buy goods from the market for a percentage determined by all DRF structures.
 
-Evens Capitalization commodity (ECC):
-calculate the accounting capitalization of planet earth and link any capitalization that will be at the full and rapid disposal of the citizens of the earth.If a full-fledged colony of people appears on Mars, then all the resources of Mars will be linked to the accounting capitalization of the product.
 
-- determine the cost and introduce an unconditional basic income through universal unblocking to the account of every citizen of the earth
-- decentralized storage in each country according to its accounting capitalization
-- The control of the interest rate of the issue to the commodity wallet is carried out by a decentralized community of citizens of the DRF and by President of DRF decentralization community of citizens
--A global reserve can be issued for a contribution to global public activity by a decentralized community of citizens according to the rules of operation of the accounting system described separately.
-- every citizen of human civilization can receive an asset according to an official document approved by the countries where the citizen received the document officially at birth, if the citizen does not have a birth certificate, he will be able to obtain a certificate in the DRF according to another official document. In order to avoid double expenses, the document must be confirmed by the official party.
-- If a citizen of the world has not received the world reserve as an unconditional basic income since the foundation of the DRF, then the citizen has the right to receive an asset for the entire period of the payments' existence.
-- The Supreme Council can buy goods from the market for a percentage determined by all DRF structures.
+Официальные контактные данные
+Different Regulytory Foundations:
++79919336422
++79960476422
+MercuryFromSun@yandex.ru 
+DifferentRegulytoryFoundation@gmai.com
+vovanishe19921@gmail.com
+[Differentrealityfund@gmail.com](mailto:Differentrealityfund@gmail.com)
+https://t.me/DifferentRegulytoryFoundations
 
 
