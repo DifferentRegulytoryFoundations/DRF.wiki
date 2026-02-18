@@ -49,10 +49,10 @@ Self-sufficient, developing management system:
 Consists of:
 - Family Council
 - DRF Fundation
-DRF Token
-DRF Pension Fund 
-DRF Fundation (RIC) - regulated investment goods
-The RIC Global Fund (GDP tokens)
+DRF Token
+DRF Pension Fund 
+DRF Fundation (RIC) - regulated investment goods
+The RIC Global Fund (GDP tokens)
 - World Reserve Currency WRC
 (non-market debt-free liquidity)
 
