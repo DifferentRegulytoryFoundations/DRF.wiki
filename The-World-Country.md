@@ -34,7 +34,7 @@ Menshenin Vladimir Dmitrievich
 
 differentregulytoryfoundations@gmail.com
 
-White paper of the country DRF - the world's first virtual country
+White paper of the country DRF - the world's first virtual and The World Country country
 
 DRF (Different Regultory Foundations) is a collection of regulatory Foundations that form a control structure called “From Center of Mass to Center of Mass.”
 The world's first virtual country.
